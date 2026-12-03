@@ -1,0 +1,34 @@
+name: Update Contribution Heatmap
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-heatmap:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate dark and light heatmap SVGs
+        run: python3 scripts/generate_heatmap.py
+
+      - name: Commit updated heatmaps
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet assets/heatmap-dark.svg assets/heatmap-light.svg; then
+            git add assets/heatmap-dark.svg assets/heatmap-light.svg
+            git commit -m "Update contribution heatmap SVGs"
+            git push
+          fi

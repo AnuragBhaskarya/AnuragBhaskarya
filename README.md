@@ -11,15 +11,15 @@
 
 <p>☕ Hydrate, hit the gym, and check the logs.</p>
 
-<img align="right" width="340" src="https://media1.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" alt="Developer typing calmly while monitor catches fire" />
+<img align="right" src="https://media1.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" alt="Developer typing calmly while monitor catches fire" />
 
 <h2>⚡️ A Few Quick Facts</h2>
 <ul>
   <li>🔐 Learning <strong>cybersecurity</strong>.</li>
-  <li>🐧 Big fan of <strong>open source</strong> &amp; small utilities.</li>
-  <li>🎛️ Into <strong>video &amp; audio editing</strong> pipelines.</li>
-  <li>📷 Hobbyist <strong>photographer</strong> &amp; <strong>gamer</strong>.</li>
-  <li>🏋️ Balancing the <strong>gym</strong> and <strong>movies / series</strong>.</li>
+  <li>🐧 <strong>Open source</strong> &amp; utility tools fan.</li>
+  <li>🎛️ <strong>Video &amp; audio editing</strong> pipelines.</li>
+  <li>📷 <strong>Photography</strong> &amp; <strong>gaming</strong>.</li>
+  <li>🏋️ <strong>Gym</strong>, <strong>movies</strong> &amp; <strong>series</strong>.</li>
 </ul>
 
 <br clear="right" />
@@ -41,6 +41,10 @@
 <h2>🗓️ Contribution Heatmap</h2>
 <p align="left">
   <a href="https://github.com/AnuragBhaskarya">
-    <img src="https://ghchart.rshah.org/39d353/AnuragBhaskarya" alt="Anurag Bhaskarya's GitHub Contribution Heatmap" width="100%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/heatmap-light.svg" />
+      <img src="./assets/heatmap-dark.svg" alt="Anurag Bhaskarya's GitHub Contribution Heatmap" width="100%" />
+    </picture>
   </a>
 </p>
