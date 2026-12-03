@@ -10,9 +10,13 @@
   </a>
 </p>
 
-<p>Most nights I'm trying to figure out why a security lab won't run, or writing scripts so I don't have to cut the same footage twice by hand.</p>
+<p>I'm doing my BCA right now and focusing on cybersecurity, Linux, and networking. I lean toward open-source software because I like being able to read the source or tweak things myself when something breaks.</p>
+
+<p>I also do plenty of video and audio editing, writing FFmpeg scripts so I don't have to cut the same footage twice by hand. Most evenings either a lab VM refuses to boot or an export fails at 98%.</p>
 
 <p>
+  <a href="https://www.linkedin.com/in/anurag-bhaskarya-876b5930a/"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=LinkedIn&logoColor=white" alt="LinkedIn Anurag Bhaskarya"></a>
+  <a href="https://open.spotify.com/user/31iqvrg446uck436ds25pazfcgwe"><img src="https://img.shields.io/badge/-Spotify-1DB954?style=flat-square&logo=Spotify&logoColor=white" alt="Spotify Anurag Bhaskarya"></a>
   <a href="https://www.instagram.com/anuragnpc/"><img src="https://img.shields.io/badge/-@anuragnpc-E4405F?style=flat-square&logo=Instagram&logoColor=white" alt="Instagram @anuragnpc"></a>
   <a href="https://x.com/AnuragBhaskarya"><img src="https://img.shields.io/badge/-@AnuragBhaskarya-0A0A0A?style=flat-square&logo=X&logoColor=white" alt="X @AnuragBhaskarya"></a>
 </p>
@@ -23,7 +27,7 @@
 
 <h2>Quick Facts</h2>
 <ul>
-  <li>🔐 Learning cybersecurity</li>
+  <li>🔐 Studying cybersecurity &amp; networking</li>
   <li>🐧 Linux, open source &amp; utility tools</li>
   <li>🎛️ Video/audio editing pipelines</li>
   <li>📷 Photography &amp; the gym</li>
